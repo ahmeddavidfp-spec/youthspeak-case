@@ -18,8 +18,8 @@
     { "src": "/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "S'inscrire", "short_name": "Inscription", "url": "/#register", "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192" } ] },
-    { "name": "Lieu et acces", "short_name": "Lieu", "url": "/#lieu", "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192" } ] },
-    { "name": "Questions frequentes", "short_name": "FAQ", "url": "/#faq", "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192" } ] }
+    { "name": "Remerciements", "short_name": "Merci", "url": "/", "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192" } ] },
+    { "name": "Speakers et intervenants", "short_name": "Speakers", "url": "/#speakers", "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192" } ] },
+    { "name": "Edition 2026", "short_name": "Edition 2026", "url": "/edition-2026", "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192" } ] }
   ]
 }
